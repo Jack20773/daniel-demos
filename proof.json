@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:10+08:00",
+  "generated_at": "2026-11-30T04:10+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -41342,25 +41342,25 @@
     },
     {
       "date": "2026-11-30",
-      "commits": 104,
+      "commits": 127,
       "tickets_done": 0,
       "tickets_verify": 0,
       "subagent_runs": 8,
       "discord_replies": 21,
-      "tokens_main_wan": 441.3,
+      "tokens_main_wan": 497.5,
       "tokens_sub_wan": 41.8,
-      "tokens_sessions": 85,
-      "tokens_msgs": 1124,
+      "tokens_sessions": 91,
+      "tokens_msgs": 1325,
       "tokens_by_model": {
-        "opus": 48.9,
-        "sonnet": 346.3,
+        "opus": 71.2,
+        "sonnet": 380.2,
         "haiku": 31.2,
         "fable": 56.8,
         "other": 0.0
       },
       "tokens_by_model_main": {
-        "opus": 48.9,
-        "sonnet": 319.2,
+        "opus": 71.2,
+        "sonnet": 353.1,
         "haiku": 16.4,
         "fable": 56.8,
         "other": 0.0
@@ -41381,6 +41381,204 @@
       "items": [],
       "items_count": 0,
       "skipped": [
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:54",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:54",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:52",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:52",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "learn-zwf 1130: 報告照退回與監管改寫（新片1件、封存7支、復原行限制）",
+          "project": "root",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:52",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "english-lessons: 背單字（看圖猜英文）——vocab 頁、157 字圖音、首頁主角卡、vocab_e2…",
+          "project": "english-lessons",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:52",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:50",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:50",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "learn-zwf-1130 回應監管：近30天沒用的 11 支 skill 封存 7 支（有現行替代品）留 4 支，…",
+          "project": "skill",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:50",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "learn-zwf-1130 退回修：復原行照 git 歷史新的在前（自動存檔/合併不給）＋skill_usage 認…",
+          "project": "看板",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:50",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:46",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:46",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:44",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:44",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:44",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:44",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:42",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:42",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:41",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:41",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:37",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:37",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:37",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:37",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:34",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:34",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:32",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:32",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:31",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:31",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:30",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:30",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:22",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:22",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:11",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:11",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:09",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:09",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 03:09",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "03:09",
+          "repo": "root"
+        },
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-11-30 02:56",
@@ -42283,6 +42481,15 @@
         },
         {
           "kind": "commit",
+          "text": "proof.json auto-refresh 2026-11-30T03:10+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "03:10",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-11-30T02:53+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -42319,7 +42526,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 104 筆 commit 未列（未 push 100、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 3、無 Co-Authored-By: Claude 1）"
+      "notes": "另有 127 筆 commit 未列（未 push 122、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 4、無 Co-Authored-By: Claude 1）"
     }
   ]
 }
