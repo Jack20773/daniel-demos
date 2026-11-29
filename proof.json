@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:15+08:00",
+  "generated_at": "2026-11-29T21:13+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -40726,25 +40726,25 @@
     },
     {
       "date": "2026-11-29",
-      "commits": 264,
+      "commits": 271,
       "tickets_done": 0,
       "tickets_verify": 0,
-      "subagent_runs": 9,
+      "subagent_runs": 10,
       "discord_replies": 18,
-      "tokens_main_wan": 1049.8,
-      "tokens_sub_wan": 32.6,
-      "tokens_sessions": 157,
-      "tokens_msgs": 2769,
+      "tokens_main_wan": 1162.9,
+      "tokens_sub_wan": 36.7,
+      "tokens_sessions": 368,
+      "tokens_msgs": 3160,
       "tokens_by_model": {
-        "opus": 351.0,
-        "sonnet": 618.0,
-        "haiku": 55.6,
+        "opus": 381.1,
+        "sonnet": 701.0,
+        "haiku": 59.7,
         "fable": 57.8,
         "other": 0.0
       },
       "tokens_by_model_main": {
-        "opus": 351.0,
-        "sonnet": 591.3,
+        "opus": 381.1,
+        "sonnet": 674.3,
         "haiku": 49.7,
         "fable": 57.8,
         "other": 0.0
@@ -40752,7 +40752,7 @@
       "tokens_by_model_sub": {
         "opus": 0.0,
         "sonnet": 26.7,
-        "haiku": 5.9,
+        "haiku": 10.0,
         "fable": 0.0,
         "other": 0.0
       },
@@ -40882,6 +40882,69 @@
       "items": [],
       "items_count": 0,
       "skipped": [
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-29 21:02",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "21:02",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-29 20:49",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "20:49",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "english-lessons: 家教說錯、已改正的句子混進通勤連播（中文→停頓→正確英文）",
+          "project": "english-lessons",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "20:48",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-29 20:47",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "20:47",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-29 20:44",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "20:44",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "報告補記殘留鎖",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "20:43",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "股癌這集：上線前第二意見關卡補洞（中斷未覆核的卡、舊卡補判、資料庫舊原句）",
+          "project": "root",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "20:43",
+          "repo": "root"
+        },
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-11-29 15:41",
@@ -43071,6 +43134,15 @@
         },
         {
           "kind": "commit",
+          "text": "proof.json auto-refresh 2026-11-29T20:15+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "20:15",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-11-29T19:14+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -43260,7 +43332,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 264 筆 commit 未列（未 push 242、無 Co-Authored-By: Claude 2、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 20）"
+      "notes": "另有 272 筆 commit 未列（未 push 249、無 Co-Authored-By: Claude 2、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 21）"
     }
   ]
 }
