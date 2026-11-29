@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T04:10+08:00",
+  "generated_at": "2026-11-30T05:11+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -41342,25 +41342,25 @@
     },
     {
       "date": "2026-11-30",
-      "commits": 127,
+      "commits": 133,
       "tickets_done": 0,
       "tickets_verify": 0,
       "subagent_runs": 8,
       "discord_replies": 21,
-      "tokens_main_wan": 497.5,
+      "tokens_main_wan": 523.7,
       "tokens_sub_wan": 41.8,
-      "tokens_sessions": 91,
-      "tokens_msgs": 1325,
+      "tokens_sessions": 93,
+      "tokens_msgs": 1385,
       "tokens_by_model": {
-        "opus": 71.2,
-        "sonnet": 380.2,
+        "opus": 72.4,
+        "sonnet": 405.1,
         "haiku": 31.2,
         "fable": 56.8,
         "other": 0.0
       },
       "tokens_by_model_main": {
-        "opus": 71.2,
-        "sonnet": 353.1,
+        "opus": 72.4,
+        "sonnet": 378.0,
         "haiku": 16.4,
         "fable": 56.8,
         "other": 0.0
@@ -41381,6 +41381,42 @@
       "items": [],
       "items_count": 0,
       "skipped": [
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 04:47",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "04:47",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "english-lessons: 「上次說錯的」意思對就算過並講差在哪（本機 AI 判；連不到才比字）；自由聊中文說明…",
+          "project": "english-lessons",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "04:45",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 04:29",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "04:29",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-11-30 04:24",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "04:24",
+          "repo": "root"
+        },
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-11-30 03:54",
@@ -42481,6 +42517,24 @@
         },
         {
           "kind": "commit",
+          "text": "backtest.html: daily refresh 2026-11-30 (auto, run_daily_an…",
+          "project": "股癌",
+          "reason": "no_coauthor",
+          "reason_label": "無 Co-Authored-By: Claude",
+          "time": "04:13",
+          "repo": "stock-signal"
+        },
+        {
+          "kind": "commit",
+          "text": "proof.json auto-refresh 2026-11-30T04:10+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "04:10",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-11-30T03:10+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -42526,7 +42580,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 127 筆 commit 未列（未 push 122、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 4、無 Co-Authored-By: Claude 1）"
+      "notes": "另有 133 筆 commit 未列（未 push 126、無 Co-Authored-By: Claude 2、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 5）"
     }
   ]
 }
