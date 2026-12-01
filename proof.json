@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:22+08:00",
+  "generated_at": "2026-12-02T03:13+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -38097,7 +38097,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-01 23:11",
-          "project": "root",
+          "project": "遠端",
           "reason": "unpushed",
           "reason_label": "未 push",
           "time": "23:11",
@@ -40575,32 +40575,32 @@
     },
     {
       "date": "2026-12-02",
-      "commits": 13,
+      "commits": 31,
       "tickets_done": 0,
       "tickets_verify": 0,
-      "subagent_runs": 0,
-      "discord_replies": 0,
-      "tokens_main_wan": 41.8,
-      "tokens_sub_wan": 0.0,
-      "tokens_sessions": 5,
-      "tokens_msgs": 136,
+      "subagent_runs": 3,
+      "discord_replies": 3,
+      "tokens_main_wan": 65.2,
+      "tokens_sub_wan": 21.0,
+      "tokens_sessions": 12,
+      "tokens_msgs": 271,
       "tokens_by_model": {
-        "opus": 1.6,
-        "sonnet": 28.9,
+        "opus": 17.2,
+        "sonnet": 54.5,
         "haiku": 0.0,
-        "fable": 11.4,
+        "fable": 14.5,
         "other": 0.0
       },
       "tokens_by_model_main": {
-        "opus": 1.6,
-        "sonnet": 28.9,
+        "opus": 17.2,
+        "sonnet": 33.5,
         "haiku": 0.0,
-        "fable": 11.4,
+        "fable": 14.5,
         "other": 0.0
       },
       "tokens_by_model_sub": {
         "opus": 0.0,
-        "sonnet": 0.0,
+        "sonnet": 21.0,
         "haiku": 0.0,
         "fable": 0.0,
         "other": 0.0
@@ -40614,6 +40614,123 @@
       "items": [],
       "items_count": 0,
       "skipped": [
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-02 02:51",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:51",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "learn-zwf 1202: 報告三件＋交件前重跑數字",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:50",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-02 02:49",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:49",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "learn-zwf-1202 第3件: skill_usage.py --how 量每支 skill 是模型自己選還是…",
+          "project": "工具",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:48",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-02 02:44",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:44",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-02 02:41",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:41",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-02 02:41",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:41",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "learn-zwf 1202 第2件: slow-cmd-guard 擋下留紀錄＋.off 開關；hook_block…",
+          "project": "hook",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:40",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-02 02:37",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:37",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "learn-zwf 1202: bigread_1202.py 量整檔大 Read 占對話字數",
+          "project": "root",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:36",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-02 02:32",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:32",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-02 02:15",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:15",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-02 02:07",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:07",
+          "repo": "root"
+        },
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-02 02:05",
@@ -40742,6 +40859,15 @@
         },
         {
           "kind": "commit",
+          "text": "proof.json auto-refresh 2026-12-02T02:22+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "02:22",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-12-02T01:20+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -40769,7 +40895,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 17 筆 commit 未列（未 push 14、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 3）"
+      "notes": "另有 31 筆 commit 未列（未 push 27、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 4）"
     }
   ]
 }
