@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:16+08:00",
+  "generated_at": "2026-12-03T01:36+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -21182,7 +21182,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-11-26 13:45",
-          "project": "root",
+          "project": "遠端",
           "reason": "unpushed",
           "reason_label": "未 push",
           "time": "13:45",
@@ -21380,7 +21380,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-11-26 12:49",
-          "project": "root",
+          "project": "遠端",
           "reason": "unpushed",
           "reason_label": "未 push",
           "time": "12:49",
@@ -24719,7 +24719,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-11-27 05:05",
-          "project": "root",
+          "project": "遠端",
           "reason": "unpushed",
           "reason_label": "未 push",
           "time": "05:05",
@@ -36787,7 +36787,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-01 12:15",
-          "project": "root",
+          "project": "遠端",
           "reason": "unpushed",
           "reason_label": "未 push",
           "time": "12:15",
@@ -36796,7 +36796,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-01 11:49",
-          "project": "root",
+          "project": "遠端",
           "reason": "unpushed",
           "reason_label": "未 push",
           "time": "11:49",
@@ -37030,7 +37030,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-01 09:02",
-          "project": "root",
+          "project": "遠端",
           "reason": "unpushed",
           "reason_label": "未 push",
           "time": "09:02",
@@ -37291,7 +37291,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-01 05:51",
-          "project": "root",
+          "project": "遠端",
           "reason": "unpushed",
           "reason_label": "未 push",
           "time": "05:51",
@@ -37327,7 +37327,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-01 04:41",
-          "project": "root",
+          "project": "遠端",
           "reason": "unpushed",
           "reason_label": "未 push",
           "time": "04:41",
@@ -37345,7 +37345,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-01 04:28",
-          "project": "root",
+          "project": "遠端",
           "reason": "unpushed",
           "reason_label": "未 push",
           "time": "04:28",
@@ -37525,7 +37525,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-01 02:02",
-          "project": "root",
+          "project": "遠端",
           "reason": "unpushed",
           "reason_label": "未 push",
           "time": "02:02",
@@ -40786,25 +40786,25 @@
     },
     {
       "date": "2026-12-03",
-      "commits": 1,
+      "commits": 38,
       "tickets_done": 0,
       "tickets_verify": 0,
-      "subagent_runs": 0,
-      "discord_replies": 11,
-      "tokens_main_wan": 17.4,
-      "tokens_sub_wan": 0.0,
-      "tokens_sessions": 4,
-      "tokens_msgs": 81,
+      "subagent_runs": 2,
+      "discord_replies": 75,
+      "tokens_main_wan": 65.0,
+      "tokens_sub_wan": 24.9,
+      "tokens_sessions": 13,
+      "tokens_msgs": 369,
       "tokens_by_model": {
-        "opus": 11.1,
-        "sonnet": 6.3,
-        "haiku": 0.0,
-        "fable": 0.0,
+        "opus": 41.8,
+        "sonnet": 23.2,
+        "haiku": 1.8,
+        "fable": 23.1,
         "other": 0.0
       },
       "tokens_by_model_main": {
-        "opus": 11.1,
-        "sonnet": 6.3,
+        "opus": 41.8,
+        "sonnet": 23.2,
         "haiku": 0.0,
         "fable": 0.0,
         "other": 0.0
@@ -40812,8 +40812,8 @@
       "tokens_by_model_sub": {
         "opus": 0.0,
         "sonnet": 0.0,
-        "haiku": 0.0,
-        "fable": 0.0,
+        "haiku": 1.8,
+        "fable": 23.1,
         "other": 0.0
       },
       "score_avg": null,
@@ -40825,6 +40825,168 @@
       "items": [],
       "items_count": 0,
       "skipped": [
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 01:08",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "01:08",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 01:06",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "01:06",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 01:04",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "01:04",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 01:04",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "01:04",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "MV、抽卡各建專案記憶檔並登索引（他 00:57 問沒分類）",
+          "project": "記憶",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "01:03",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 01:01",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "01:01",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "mv-template 進版控（原本 0 筆提交，改壞救不回；排除 log/models/node_modules）",
+          "project": "mv-template",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "01:00",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 00:58",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "00:58",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 00:57",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "00:57",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 00:56",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "00:56",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 00:55",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "00:55",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 00:50",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "00:50",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "賈維斯做法：交接等他題不剪、回報末列我替你定的；GPT 通測紀錄",
+          "project": "記憶",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "00:49",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 00:48",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "00:48",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 00:47",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "00:47",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 00:46",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "00:46",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 00:42",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "00:42",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 00:39",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "00:39",
+          "repo": "root"
+        },
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-03 00:37",
@@ -41052,6 +41214,15 @@
         },
         {
           "kind": "commit",
+          "text": "proof.json auto-refresh 2026-12-03T01:16+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "01:16",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "gpt-chat: 加連線測試",
           "project": "工作證明頁",
           "reason": "no_coauthor",
@@ -41070,7 +41241,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 27 筆 commit 未列（未 push 25、無 Co-Authored-By: Claude 2）"
+      "notes": "另有 46 筆 commit 未列（未 push 43、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 1、無 Co-Authored-By: Claude 2）"
     }
   ]
 }
