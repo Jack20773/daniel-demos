@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:16+08:00",
+  "generated_at": "2026-12-03T03:15+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -40786,24 +40786,24 @@
     },
     {
       "date": "2026-12-03",
-      "commits": 55,
+      "commits": 65,
       "tickets_done": 0,
       "tickets_verify": 0,
-      "subagent_runs": 2,
+      "subagent_runs": 5,
       "discord_replies": 75,
-      "tokens_main_wan": 98.9,
-      "tokens_sub_wan": 24.9,
-      "tokens_sessions": 22,
-      "tokens_msgs": 489,
+      "tokens_main_wan": 108.7,
+      "tokens_sub_wan": 46.2,
+      "tokens_sessions": 26,
+      "tokens_msgs": 585,
       "tokens_by_model": {
-        "opus": 47.8,
-        "sonnet": 51.0,
+        "opus": 57.7,
+        "sonnet": 72.3,
         "haiku": 1.8,
         "fable": 23.1,
         "other": 0.0
       },
       "tokens_by_model_main": {
-        "opus": 47.8,
+        "opus": 57.7,
         "sonnet": 51.0,
         "haiku": 0.0,
         "fable": 0.0,
@@ -40811,7 +40811,7 @@
       },
       "tokens_by_model_sub": {
         "opus": 0.0,
-        "sonnet": 0.0,
+        "sonnet": 21.3,
         "haiku": 1.8,
         "fable": 23.1,
         "other": 0.0
@@ -40825,6 +40825,87 @@
       "items": [],
       "items_count": 0,
       "skipped": [
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 02:48",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:48",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "learn-zwf 12/03: 報告三件（Fable 5.2 指南兩條＋OpenAI 可監看）",
+          "project": "root",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:47",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "learn-zwf 1203-3: 派工單『被權限擋下就停』寫清例外（安全檢查拒指令寫法≠禁區）＋perm_stop …",
+          "project": "工具",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:45",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 02:43",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:43",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "learn-zwf 1203-2: 收尾 Stop hook 擋下要留紀錄（OpenAI monitorability…",
+          "project": "hook",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:42",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 02:38",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:38",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "learn-zwf 1203-1: 員工派工單加 Fable 5.2 Finishing work（普通障礙自排、真禁…",
+          "project": "工具",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:37",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 02:32",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:32",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 02:29",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:29",
+          "repo": "root"
+        },
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-03 01:51",
@@ -41286,6 +41367,15 @@
         },
         {
           "kind": "commit",
+          "text": "proof.json auto-refresh 2026-12-03T02:16+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "02:16",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-12-03T01:36+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -41322,7 +41412,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 55 筆 commit 未列（未 push 51、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 2、無 Co-Authored-By: Claude 2）"
+      "notes": "另有 65 筆 commit 未列（未 push 60、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 3、無 Co-Authored-By: Claude 2）"
     }
   ]
 }
