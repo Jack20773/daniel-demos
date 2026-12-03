@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:18+08:00",
+  "generated_at": "2026-12-03T13:14+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -40786,25 +40786,25 @@
     },
     {
       "date": "2026-12-03",
-      "commits": 144,
+      "commits": 163,
       "tickets_done": 0,
       "tickets_verify": 0,
-      "subagent_runs": 5,
-      "discord_replies": 89,
-      "tokens_main_wan": 190.2,
-      "tokens_sub_wan": 46.2,
-      "tokens_sessions": 39,
-      "tokens_msgs": 821,
+      "subagent_runs": 6,
+      "discord_replies": 109,
+      "tokens_main_wan": 265.1,
+      "tokens_sub_wan": 48.0,
+      "tokens_sessions": 45,
+      "tokens_msgs": 1020,
       "tokens_by_model": {
-        "opus": 85.1,
-        "sonnet": 104.3,
-        "haiku": 6.7,
+        "opus": 155.2,
+        "sonnet": 109.1,
+        "haiku": 8.5,
         "fable": 40.3,
         "other": 0.0
       },
       "tokens_by_model_main": {
-        "opus": 85.1,
-        "sonnet": 83.0,
+        "opus": 155.2,
+        "sonnet": 87.8,
         "haiku": 4.9,
         "fable": 17.2,
         "other": 0.0
@@ -40812,7 +40812,7 @@
       "tokens_by_model_sub": {
         "opus": 0.0,
         "sonnet": 21.3,
-        "haiku": 1.8,
+        "haiku": 3.6,
         "fable": 23.1,
         "other": 0.0
       },
@@ -40825,6 +40825,168 @@
       "items": [],
       "items_count": 0,
       "skipped": [
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 12:50",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:50",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 12:46",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:46",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 12:44",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:44",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "verifier-exam-drop-1203: 驗收派工單第1條加硬規則（驗什麼的路沒走成不准PASS、宣稱行為自挑…",
+          "project": "看板",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:43",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 12:42",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:42",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 12:42",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:42",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 12:41",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:41",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 12:40",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:40",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 12:40",
+          "project": "hook",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:40",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 12:39",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:39",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 12:39",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:39",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 12:38",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:38",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 12:38",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:38",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 12:33",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:33",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "review: 羅盤判準改讀 11_talk_and_work.md 原文全文（開機 md 瘦身後；他 1577905…",
+          "project": "root",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:32",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 12:30",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:30",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-03 12:29",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:29",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: 開機 md 瘦身套用正式檔（他 1577719489053597769、同意差 150 字 …",
+          "project": "制度",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "12:29",
+          "repo": "root"
+        },
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-03 11:38",
@@ -41988,6 +42150,15 @@
         },
         {
           "kind": "commit",
+          "text": "proof.json auto-refresh 2026-12-03T12:18+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "12:18",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-12-03T11:18+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -42123,7 +42294,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 144 筆 commit 未列（未 push 128、無 Co-Authored-By: Claude 4、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 12）"
+      "notes": "另有 163 筆 commit 未列（未 push 146、無 Co-Authored-By: Claude 4、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 13）"
     }
   ]
 }
