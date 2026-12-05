@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:20+08:00",
+  "generated_at": "2026-12-06T03:28+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -27343,7 +27343,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-01 02:32",
-          "project": "遠端",
+          "project": "root",
           "reason": "unpushed",
           "reason_label": "未 push",
           "time": "02:32",
@@ -36805,7 +36805,7 @@
     },
     {
       "date": "2026-12-06",
-      "commits": 2,
+      "commits": 3,
       "tickets_done": 0,
       "tickets_verify": 0,
       "subagent_runs": 0,
@@ -36846,6 +36846,15 @@
       "skipped": [
         {
           "kind": "commit",
+          "text": "proof.json auto-refresh 2026-12-06T02:20+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "02:20",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-12-06T01:19+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -36864,7 +36873,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 2 筆 commit 未列（自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 2）"
+      "notes": "另有 3 筆 commit 未列（自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 3）"
     }
   ]
 }
