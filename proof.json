@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:04+08:00",
+  "generated_at": "2026-12-05T20:21+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -40574,6 +40574,15 @@
         },
         {
           "kind": "commit",
+          "text": "proof.json auto-refresh 2026-12-05T20:04+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "20:04",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-12-05T18:24+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -40754,7 +40763,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 142 筆 commit 未列（未 push 121、無 Co-Authored-By: Claude 2、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 19）"
+      "notes": "另有 143 筆 commit 未列（未 push 121、無 Co-Authored-By: Claude 2、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 20）"
     }
   ]
 }
