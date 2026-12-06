@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:34+08:00",
+  "generated_at": "2026-12-06T10:36+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -36805,7 +36805,7 @@
     },
     {
       "date": "2026-12-06",
-      "commits": 9,
+      "commits": 10,
       "tickets_done": 0,
       "tickets_verify": 0,
       "subagent_runs": 0,
@@ -37071,6 +37071,15 @@
       "skipped": [
         {
           "kind": "commit",
+          "text": "proof.json auto-refresh 2026-12-06T09:34+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "09:34",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-12-06T08:19+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -37152,7 +37161,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 9 筆 commit 未列（自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 9）"
+      "notes": "另有 10 筆 commit 未列（自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 10）"
     }
   ]
 }
