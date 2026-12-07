@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:23+08:00",
+  "generated_at": "2026-12-08T03:19+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -33099,24 +33099,24 @@
     },
     {
       "date": "2026-12-08",
-      "commits": 9,
+      "commits": 22,
       "tickets_done": 0,
       "tickets_verify": 0,
-      "subagent_runs": 0,
+      "subagent_runs": 3,
       "discord_replies": 0,
-      "tokens_main_wan": 53.6,
-      "tokens_sub_wan": 0.0,
-      "tokens_sessions": 4,
-      "tokens_msgs": 197,
+      "tokens_main_wan": 64.3,
+      "tokens_sub_wan": 38.9,
+      "tokens_sessions": 8,
+      "tokens_msgs": 348,
       "tokens_by_model": {
-        "opus": 46.8,
-        "sonnet": 0.0,
+        "opus": 57.4,
+        "sonnet": 38.9,
         "haiku": 0.0,
         "fable": 6.9,
         "other": 0.0
       },
       "tokens_by_model_main": {
-        "opus": 46.8,
+        "opus": 57.4,
         "sonnet": 0.0,
         "haiku": 0.0,
         "fable": 6.9,
@@ -33124,7 +33124,7 @@
       },
       "tokens_by_model_sub": {
         "opus": 0.0,
-        "sonnet": 0.0,
+        "sonnet": 38.9,
         "haiku": 0.0,
         "fable": 0.0,
         "other": 0.0
@@ -33138,6 +33138,96 @@
       "items": [],
       "items_count": 0,
       "skipped": [
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 02:58",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:58",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "learn-zwf 12/08: 報告三件（保全延後重開、nudge 限速重試、派工單帶退回實況）",
+          "project": "root",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:57",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 02:56",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:56",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "派工單帶部門近 14 天驗收退回實況（Addy Osmani 失敗清單／退回率；learn-zwf 1208 第 3 …",
+          "project": "工具",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:56",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 02:51",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:51",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 02:49",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:49",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 02:41",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:41",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "learn-zwf 1208 第 1 件：12/13 驗證計時器加第 4 條（他聊天時延後重開）",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:40",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "保全重開：他 5 分鐘內有傳 Discord 訊息就延後建重開旗標（Gemini 4 Live 學習件；重開那 1～2…",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:39",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 02:31",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:31",
+          "repo": "root"
+        },
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-08 02:03",
@@ -33221,6 +33311,15 @@
         },
         {
           "kind": "commit",
+          "text": "proof.json auto-refresh 2026-12-08T02:23+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "02:23",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-12-08T01:22+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -33239,7 +33338,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 11 筆 commit 未列（未 push 9、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 2）"
+      "notes": "另有 22 筆 commit 未列（未 push 19、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 3）"
     }
   ]
 }
