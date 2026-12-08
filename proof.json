@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:23+08:00",
+  "generated_at": "2026-12-08T15:19+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -33099,24 +33099,24 @@
     },
     {
       "date": "2026-12-08",
-      "commits": 150,
+      "commits": 154,
       "tickets_done": 0,
       "tickets_verify": 0,
       "subagent_runs": 6,
       "discord_replies": 11,
-      "tokens_main_wan": 723.8,
+      "tokens_main_wan": 728.6,
       "tokens_sub_wan": 46.6,
       "tokens_sessions": 70,
-      "tokens_msgs": 1848,
+      "tokens_msgs": 1881,
       "tokens_by_model": {
-        "opus": 288.7,
+        "opus": 293.5,
         "sonnet": 430.3,
         "haiku": 16.5,
         "fable": 34.9,
         "other": 0.0
       },
       "tokens_by_model_main": {
-        "opus": 288.7,
+        "opus": 293.5,
         "sonnet": 391.4,
         "haiku": 8.9,
         "fable": 34.9,
@@ -33136,7 +33136,8 @@
       "corrections_new": 0,
       "highlights": [
         "晨讀 12/08 備援上線（Vercel 每日部署上限）",
-        "MV 轉場元件頁備援上線（Vercel 每日部署上限）"
+        "MV 轉場元件頁備援上線（Vercel 每日部署上限）",
+        "fix: 首頁鈕改相對路徑，GitHub Pages 子路徑下不再 404"
       ],
       "items": [
         {
@@ -33162,10 +33163,49 @@
           "time": "08:49",
           "plain": null,
           "plain_ok": false
+        },
+        {
+          "kind": "commit",
+          "text": "fix: 首頁鈕改相對路徑，GitHub Pages 子路徑下不再 404",
+          "project": "工作證明頁",
+          "by": "未對",
+          "evidence_url": "https://github.com/Jack20773/daniel-demos/commit/91628d0f3bdbb4fdb78112873c1c7dc8935b396c",
+          "evidence_label": "commit 91628d0",
+          "verified": true,
+          "time": "15:02",
+          "plain": null,
+          "plain_ok": false
         }
       ],
-      "items_count": 2,
+      "items_count": 3,
       "skipped": [
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 15:03",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "15:03",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 14:29",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "14:29",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 14:15",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "14:15",
+          "repo": "root"
+        },
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-08 14:03",
@@ -34374,6 +34414,15 @@
         },
         {
           "kind": "commit",
+          "text": "proof.json auto-refresh 2026-12-08T14:23+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "14:23",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-12-08T13:28+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -34509,7 +34558,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 149 筆 commit 未列（未 push 133、無 Co-Authored-By: Claude 2、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 14）"
+      "notes": "另有 153 筆 commit 未列（未 push 136、無 Co-Authored-By: Claude 2、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 15）"
     }
   ]
 }
