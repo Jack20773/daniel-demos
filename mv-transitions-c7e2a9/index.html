@@ -1,0 +1,107 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MV 轉場零件：範本的 10 招</title><style>
+:root{--ink:#0d0b10;--paper:#ece6dc;--red:#c8102e;--mute:#9d948a}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--paper);font:15px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+header{padding:28px 18px 10px}h1{font:700 24px/1.35 "Noto Serif TC","Noto Serif JP",serif;margin:0 0 10px;letter-spacing:.04em}
+.lead{color:#d8d0c4;margin:0 0 8px}.sub{color:var(--mute);font-size:13px}
+nav{display:flex;flex-wrap:wrap;gap:6px;padding:6px 18px 16px}nav a{color:var(--paper);text-decoration:none;font-size:13px;padding:3px 10px;border:1px solid #3a333c;border-radius:999px}
+.t{padding:18px 0 22px;border-top:1px solid #2a2430}.t h2{font:700 19px/1.3 "Noto Serif TC","Noto Serif JP",serif;margin:0 18px 10px;display:flex;align-items:baseline;gap:8px}
+.n{color:var(--red);font:700 15px/1 ui-monospace,monospace}h2 code{margin-left:auto;font:13px ui-monospace,monospace;color:var(--mute)}
+.v{position:relative;background:#000}.v video{display:block;width:100%;aspect-ratio:8/9}
+.lt,.lb{position:absolute;left:8px;font-size:11px;padding:1px 7px;background:#000a;color:#fff;border-radius:3px}.lt{top:8px}.lb{top:calc(50% + 8px);background:var(--red)}
+.slow{position:absolute;right:8px;bottom:8px;font-size:12px;padding:5px 10px;border-radius:4px;border:0;background:#000b;color:#fff}.slow.on{background:var(--red)}
+.what{margin:12px 18px 6px;font-size:16px;color:#fff}dl{margin:0 18px;display:grid;grid-template-columns:4.6em 1fr;gap:4px 10px;font-size:14px}dt{color:var(--mute)}dd{margin:0}
+dd code,.box code{font:12.5px/1.5 ui-monospace,monospace;background:#1c1820;padding:1px 5px;border-radius:3px;word-break:break-all}
+.chk{margin:10px 18px 0;font-size:12px;color:var(--mute)}
+.box{margin:18px;padding:14px 16px;background:#17141b;border-radius:8px;font-size:14px}.box h3{margin:0 0 8px;font:700 16px/1.4 "Noto Serif TC",serif}
+.box ul{margin:0;padding-left:1.2em}.bad{color:#ff8b8b}footer{padding:20px 18px 40px;color:var(--mute);font-size:12px}
+</style></head><body><!--back-btn--><style>body{padding-bottom:72px!important}#_bk{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom));right:16px;z-index:2147483647;min-width:44px;height:44px;padding:0 16px;display:flex;align-items:center;justify-content:center;border-radius:22px;background:rgba(20,20,20,.6);color:#fff;font:600 15px/1 system-ui,-apple-system,sans-serif;text-decoration:none;border:1px solid rgba(255,255,255,.55);box-shadow:0 1px 6px rgba(0,0,0,.35);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:.88}#_bk:active{opacity:1}</style><a id="_bk" href="/index.html" aria-label="回首頁">&larr; 首頁</a><script>(function(){function go(){try{var r=document.referrer;if(!r)return;var u=new URL(r);if(u.host===location.host&&/^\/(index\.html)?$/.test(u.pathname))return;document.querySelectorAll('a#_bk').forEach(function(b){b.innerHTML='&larr; 返回';b.setAttribute('aria-label','返回上一頁');b.addEventListener('click',function(e){e.preventDefault();if(history.length>1)history.back();else{window.close();setTimeout(function(){location.href=r},300)}})})}catch(e){}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})()</script><!--/back-btn-->
+<header><h1>MV 轉場零件：《妄想感傷代償連盟》的 10 招</h1>
+<p class="lead">範本 270 秒裡幾乎不硬切，換畫面都是程式畫的轉場。我逐格看完挑出 10 招，做成模板零件；每招上面是範本那一秒，下面是同一個零件套在鎖の少女的畫面上（同長度、同步播）。</p>
+<p class="sub">以前模板只有硬切和幾種主題轉場（wipe／flash／push／whip）；現在 song.json 一行 <code>"trans": "beam"</code> 就能在那一場用範本的招。畫面不放鎖、鎖鏈、鳥籠、展示櫃。看不清楚就按「慢放 ¼」。</p></header>
+<nav><a href="#beam">光束斜掃溶接</a><a href="#bloom">光暈溶接</a><a href="#line">一線開幕</a><a href="#panels">四格逐拍亮</a><a href="#flip">黑白翻轉硬切</a><a href="#stab">插一格</a><a href="#card">透視卡片飛入</a><a href="#through">推穿</a><a href="#white">淡入白</a><a href="#swap">同景只換字</a></nav>
+<section class="t" id="beam">
+<h2><span class="n">01</span>光束斜掃溶接<code>beam</code></h2>
+<div class="v"><video src="mvtr-c7e2a9/beam.mp4" muted loop playsinline preload="metadata"></video><span class="lt">範本 45.9 秒（月→齒輪）</span><span class="lb">我們・鎖の少女</span>
+<button class="slow" type="button">慢放 ¼</button></div>
+<p class="what">一道斜的暖色光束從左下掃到右上，光最亮那一下底下溶到下一個畫面。</p>
+<dl><dt>範本用在</dt><dd>整首最常用：45.97、66.77、120.17、140.37、201.5，都是換段的地方。</dd><dt>適合用在</dt><dd>段落交界（主歌→導歌、導歌→副歌）。一首 4～6 次，別每場都用。</dd><dt>怎麼指定</dt><dd><code>&quot;override&quot;: {&quot;12&quot;: {&quot;trans&quot;: &quot;beam&quot;}}</code></dd></dl>
+<p class="chk">自查 ✓　轉場型：範本 重心1.22s 最大一格佔39% 變化5格｜我們 重心1.21s 最大一格佔25% 變化8格</p>
+</section><section class="t" id="bloom">
+<h2><span class="n">02</span>光暈溶接<code>bloom</code></h2>
+<div class="v"><video src="mvtr-c7e2a9/bloom.mp4" muted loop playsinline preload="metadata"></video><span class="lt">範本 35.0 秒（知っちゃった→稿紙）</span><span class="lb">我們・鎖の少女</span>
+<button class="slow" type="button">慢放 ¼</button></div>
+<p class="what">畫面中間起一團柔光，舊畫面在光裡淡掉、新畫面從光裡浮出來。</p>
+<dl><dt>範本用在</dt><dd>9.0、35.13、135.5：亮底大字 → 暗場。</dd><dt>適合用在</dt><dd>抒情、從大字畫面回到敘事畫面；亮→暗最自然。</dd><dt>怎麼指定</dt><dd><code>&quot;trans&quot;: &quot;bloom&quot;</code></dd></dl>
+<p class="chk">自查 ✓　轉場型：範本 重心1.14s 最大一格佔19% 變化9格｜我們 重心1.17s 最大一格佔40% 變化4格</p>
+</section><section class="t" id="line">
+<h2><span class="n">03</span>一線開幕<code>line</code></h2>
+<div class="v"><video src="mvtr-c7e2a9/line.mp4" muted loop playsinline preload="metadata"></video><span class="lt">範本 196.3 秒（琥珀→紅底奔跑）</span><span class="lb">我們・鎖の少女</span>
+<button class="slow" type="button">慢放 ¼</button></div>
+<p class="what">先暗到全黑，正中一條細線往兩邊長，新畫面從線上下打開。</p>
+<dl><dt>範本用在</dt><dd>196.3–196.8，副歌前最後一口氣。</dd><dt>適合用在</dt><dd>副歌前、大轉折前。一首 1～2 次，留給最重的那一刀。</dd><dt>怎麼指定</dt><dd><code>&quot;trans&quot;: &quot;line&quot;</code></dd></dl>
+<p class="chk">自查 ✓　轉場型：範本 重心1.42s 最大一格佔19% 變化12格｜我們 重心1.27s 最大一格佔51% 變化4格</p>
+</section><section class="t" id="panels">
+<h2><span class="n">04</span>四格逐拍亮<code>panels</code></h2>
+<div class="v"><video src="mvtr-c7e2a9/panels.mp4" muted loop playsinline preload="metadata"></video><span class="lt">範本 58.1 秒（妄想／感傷／代償／連盟）</span><span class="lb">我們・鎖の少女</span>
+<button class="slow" type="button">慢放 ¼</button></div>
+<p class="what">先暗掉，四塊面板照拍子一塊一塊「啪」出來，每塊一拍。</p>
+<dl><dt>範本用在</dt><dd>58.1–61.2，把歌名拆四塊打在拍子上。</dd><dt>適合用在</dt><dd>關鍵詞拆成 4 塊、間奏或副歌入口；字要短（2～3 字）。</dd><dt>怎麼指定</dt><dd><code>段落元件裡用 &lt;TransPanels panels={[…4 塊]} beat={拍長} /&gt;</code></dd></dl>
+<p class="chk">自查 ✓　硬切型：範本 2 刀／我們 2 刀</p>
+</section><section class="t" id="flip">
+<h2><span class="n">05</span>黑白翻轉硬切<code>flip</code></h2>
+<div class="v"><video src="mvtr-c7e2a9/flip.mp4" muted loop playsinline preload="metadata"></video><span class="lt">範本 76.6 秒（愛／厭）</span><span class="lb">我們・鎖の少女</span>
+<button class="slow" type="button">慢放 ¼</button></div>
+<p class="what">白底紅字＋頭像在左 ↔ 黑底白字＋頭像在右，每 2 拍硬切一次，不溶接。</p>
+<dl><dt>範本用在</dt><dd>76.6–94、214–231，副歌重複的兩個字。</dd><dt>適合用在</dt><dd>副歌重複句、兩個對立的字（愛／嫌）。這招本身就是硬切，硬切要切在拍上。</dd><dt>怎麼指定</dt><dd><code>&lt;TransFlip items={[白版, 黑版]} every={2} beat={拍長} /&gt;</code></dd></dl>
+<p class="chk">自查 ✓　硬切型：範本 3 刀／我們 5 刀</p>
+</section><section class="t" id="stab">
+<h2><span class="n">06</span>插一格<code>stab</code></h2>
+<div class="v"><video src="mvtr-c7e2a9/stab.mp4" muted loop playsinline preload="metadata"></video><span class="lt">範本 214.0 秒</span><span class="lb">我們・鎖の少女</span>
+<button class="slow" type="button">慢放 ¼</button></div>
+<p class="what">換畫面前先閃 2 格反色的一個字（黑底放射＋白字），再進新畫面。</p>
+<dl><dt>範本用在</dt><dd>214.03–214.07，翻轉段入口。</dd><dt>適合用在</dt><dd>副歌第一拍前一格；一首 1～2 次，多了就變閃爍。</dd><dt>怎麼指定</dt><dd><code>&lt;TransStab stab={反色字} from={…} to={…} /&gt;</code></dd></dl>
+<p class="chk">自查 ✓　硬切型：範本 1 刀／我們 2 刀</p>
+</section><section class="t" id="card">
+<h2><span class="n">07</span>透視卡片飛入<code>card</code></h2>
+<div class="v"><video src="mvtr-c7e2a9/card.mp4" muted loop playsinline preload="metadata"></video><span class="lt">範本 51.5 秒（齒輪→稿紙）</span><span class="lb">我們・鎖の少女</span>
+<button class="slow" type="button">慢放 ¼</button></div>
+<p class="what">下一景的主體（紙卡）半透明、斜著、比最後大一圈從前面飛進來，蓋過舊畫面再落到位置。</p>
+<dl><dt>範本用在</dt><dd>51.47、140.47：主歌換到「稿紙」世界。</dd><dt>適合用在</dt><dd>下一景有一個主體物件（紙、相框、手機畫面）；主體位置要先排好＝對位轉場。</dd><dt>怎麼指定</dt><dd><code>&quot;trans&quot;: &quot;card&quot;（整張下一景當卡）或 &lt;TransCard card={主體} /&gt;</code></dd></dl>
+<p class="chk">自查 ✓　轉場型：範本 重心1.12s 最大一格佔12% 變化15格｜我們 重心1.15s 最大一格佔31% 變化8格</p>
+</section><section class="t" id="through">
+<h2><span class="n">08</span>推穿<code>through</code></h2>
+<div class="v"><video src="mvtr-c7e2a9/through.mp4" muted loop playsinline preload="metadata"></video><span class="lt">範本 207.4 秒（紅心）</span><span class="lb">我們・鎖の少女</span>
+<button class="slow" type="button">慢放 ¼</button></div>
+<p class="what">前景字條先糊掉，鏡頭往主體衝進去，舊畫面放大淡掉、新畫面從近處收回。</p>
+<dl><dt>範本用在</dt><dd>207.4–207.57 紅心、72.2 隧道→剪影。</dd><dt>適合用在</dt><dd>同一個主體從遠到近（全景→特寫）、副歌第二輪加重。</dd><dt>怎麼指定</dt><dd><code>&quot;trans&quot;: &quot;through&quot;</code></dd></dl>
+<p class="chk">自查 ✓　轉場型：範本 重心1.09s 最大一格佔30% 變化7格｜我們 重心1.18s 最大一格佔20% 變化9格</p>
+</section><section class="t" id="white">
+<h2><span class="n">09</span>淡入白<code>white</code></h2>
+<div class="v"><video src="mvtr-c7e2a9/white.mp4" muted loop playsinline preload="metadata"></video><span class="lt">範本 177.9 秒（城市→白底剪影）</span><span class="lb">我們・鎖の少女</span>
+<button class="slow" type="button">慢放 ¼</button></div>
+<p class="what">舊畫面溶進米白，新畫面緊接著從米白慢慢浮出來。</p>
+<dl><dt>範本用在</dt><dd>4.4 片頭、178.0、213.0、244.9。</dd><dt>適合用在</dt><dd>從暗場進白底版面、進回憶段、片尾。</dd><dt>怎麼指定</dt><dd><code>&quot;trans&quot;: &quot;white&quot;</code></dd></dl>
+<p class="chk">自查 ✓　轉場型：範本 重心1.21s 最大一格佔10% 變化18格｜我們 重心1.15s 最大一格佔34% 變化4格</p>
+</section><section class="t" id="swap">
+<h2><span class="n">10</span>同景只換字<code>swap</code></h2>
+<div class="v"><video src="mvtr-c7e2a9/swap.mp4" muted loop playsinline preload="metadata"></video><span class="lt">範本 69.9 秒（隧道裡換字條）</span><span class="lb">我們・鎖の少女</span>
+<button class="slow" type="button">慢放 ¼</button></div>
+<p class="what">背景不動，只有字條：舊字往左滑走、新字從右滑進來。</p>
+<dl><dt>範本用在</dt><dd>69.9–70.2、131.8：同一個世界裡換句。</dd><dt>適合用在</dt><dd>同一段裡換句，不要整個畫面切——範本大部分換句都是這招。</dd><dt>怎麼指定</dt><dd><code>&lt;TransSwap bg={背景} from={舊字} to={新字} /&gt;</code></dd></dl>
+<p class="chk">自查 ✓　轉場型：範本 重心1.27s 最大一格佔15% 變化14格｜我們 重心1.14s 最大一格佔26% 變化8格</p>
+</section>
+<div class="box"><h3>怎麼用在一首歌</h3><ul>
+<li>兩場之間的招（beam、bloom、line、card、through、white）：<code>songs/&lt;歌&gt;/song.json</code> 的 <code>"override": {"場次": {"trans": "beam"}}</code> → 重排、出片。場次看 <code>plan.tsv</code>。</li>
+<li>段落裡的招（panels、flip、stab、swap）：在自己的段落元件 import <code>engine/src/transitions.tsx</code>。</li>
+<li>沒寫 trans 的舊歌一格都不變（千本櫻 3 格逐像素比對相同）。</li></ul></div>
+<div class="box"><h3>自查會不會抓錯</h3><p>故意把「光束斜掃」下面換成硬切（沒有轉場）餵同一支檢查：</p>
+<video src="mvtr-c7e2a9/cut.mp4" muted loop playsinline preload="metadata" style="width:100%;aspect-ratio:8/9;display:block;margin:8px 0" controls></video>
+<p class="bad">✗ 紅 pair_cut.mp4       3.00s  轉場型：範本 重心1.22s 最大一格佔39% 變化5格｜我們 重心1.23s 最大一格佔98% 變化1格</p><p class="sub">檢查只量「該轉場的地方是不是變成一刀硬切、時間有沒有錯開」，量不到配色和設計好不好；像不像要靠眼睛看上面每一組。</p></div>
+<footer>卡 goodnews-create-makeup-20261207-transitions｜零件 300_Projects/mv-template/engine/src/transitions.tsx｜示範 transitionsDemo.tsx｜出片 trans_demo.py｜自查 check_trans.py</footer>
+<script>
+const vs=[...document.querySelectorAll('.t video')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.play().catch(()=>{});else e.target.pause();}),{threshold:.4});
+vs.forEach(v=>io.observe(v));
+document.querySelectorAll('.slow').forEach(b=>b.onclick=()=>{const v=b.parentNode.querySelector('video');const on=v.playbackRate===1;v.playbackRate=on?.25:1;b.classList.toggle('on',on);b.textContent=on?'正常速度':'慢放 ¼';});
+</script></body></html>
