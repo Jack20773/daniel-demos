@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:31+08:00",
+  "generated_at": "2026-12-08T23:39+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -33099,24 +33099,24 @@
     },
     {
       "date": "2026-12-08",
-      "commits": 220,
+      "commits": 233,
       "tickets_done": 0,
       "tickets_verify": 0,
       "subagent_runs": 6,
       "discord_replies": 15,
-      "tokens_main_wan": 932.4,
+      "tokens_main_wan": 994.4,
       "tokens_sub_wan": 46.6,
-      "tokens_sessions": 88,
-      "tokens_msgs": 2587,
+      "tokens_sessions": 100,
+      "tokens_msgs": 2797,
       "tokens_by_model": {
-        "opus": 454.7,
+        "opus": 516.7,
         "sonnet": 466.1,
         "haiku": 23.2,
         "fable": 34.9,
         "other": 0.0
       },
       "tokens_by_model_main": {
-        "opus": 454.7,
+        "opus": 516.7,
         "sonnet": 427.2,
         "haiku": 15.6,
         "fable": 34.9,
@@ -33179,6 +33179,123 @@
       ],
       "items_count": 3,
       "skipped": [
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 23:02",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "23:02",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 22:55",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "22:55",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 22:55",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "22:55",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "blackwin_log: 6 筆舊待修補記為 LghubLeak（事後補記）＋反例測試紀錄",
+          "project": "pc-glance",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "22:54",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "blackwin: 追得到 pythonw 排程開的主控台子程序並自動補 CREATE_NO_WINDOW；修 Lgh…",
+          "project": "工具",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "22:54",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 22:44",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "22:44",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 22:43",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "22:43",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 22:43",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "22:43",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 22:37",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "22:37",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 22:23",
+          "project": "工具",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "22:23",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 22:23",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "22:23",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 22:22",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "22:22",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-08 22:13",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "22:13",
+          "repo": "root"
+        },
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-08 21:57",
@@ -34927,6 +35044,15 @@
         },
         {
           "kind": "commit",
+          "text": "proof.json auto-refresh 2026-12-08T22:31+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "22:31",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-12-08T21:29+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -35134,7 +35260,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 217 筆 commit 未列（未 push 193、無 Co-Authored-By: Claude 2、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 22）"
+      "notes": "另有 231 筆 commit 未列（未 push 206、無 Co-Authored-By: Claude 2、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 23）"
     }
   ]
 }
