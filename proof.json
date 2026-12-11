@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:13+08:00",
+  "generated_at": "2026-12-12T03:14+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -8652,7 +8652,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-01 03:54",
-          "project": "遠端",
+          "project": "root",
           "reason": "unpushed",
           "reason_label": "未 push",
           "time": "03:54",
@@ -30985,32 +30985,32 @@
     },
     {
       "date": "2026-12-12",
-      "commits": 41,
+      "commits": 60,
       "tickets_done": 0,
       "tickets_verify": 0,
-      "subagent_runs": 0,
+      "subagent_runs": 3,
       "discord_replies": 6,
-      "tokens_main_wan": 198.7,
-      "tokens_sub_wan": 0.0,
-      "tokens_sessions": 19,
-      "tokens_msgs": 399,
+      "tokens_main_wan": 244.8,
+      "tokens_sub_wan": 29.2,
+      "tokens_sessions": 25,
+      "tokens_msgs": 569,
       "tokens_by_model": {
-        "opus": 152.2,
-        "sonnet": 43.5,
+        "opus": 177.0,
+        "sonnet": 84.6,
         "haiku": 0.0,
-        "fable": 3.0,
+        "fable": 12.4,
         "other": 0.0
       },
       "tokens_by_model_main": {
-        "opus": 152.2,
-        "sonnet": 43.5,
+        "opus": 177.0,
+        "sonnet": 55.4,
         "haiku": 0.0,
-        "fable": 3.0,
+        "fable": 12.4,
         "other": 0.0
       },
       "tokens_by_model_sub": {
         "opus": 0.0,
-        "sonnet": 0.0,
+        "sonnet": 29.2,
         "haiku": 0.0,
         "fable": 0.0,
         "other": 0.0
@@ -31024,6 +31024,159 @@
       "items": [],
       "items_count": 0,
       "skipped": [
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 02:56",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:56",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "跟張維峰學 12/12 報告：3/3（Duet 附我推、三行推播不重貼、保全同句去重）",
+          "project": "root",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:55",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "保全 Discord 推播：同一句話以判決去重（不再每開新對話就重推），讀不到上下文 24h、登入過期 6h；加測試與…",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:54",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 02:52",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:52",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 02:50",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:50",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 02:50",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:50",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 02:48",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:48",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "學 always-on agents 記憶：戰情室三行推播不再整串重貼上次已報的事（折成「另 N 件上次已報」）；加實…",
+          "project": "工具",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:47",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 02:42",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:42",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "學 Duet 補洞：建議要有內容（我推：好 擋）、全路徑逐一實跑、autodispatch 程式掛的等他句放行不寫假我…",
+          "project": "看板",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:41",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 02:39",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:39",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 02:36",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:36",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "學 Claude Duet：等丹尼爾的問句沒附我推就擋寫入、推播沒猜測不再寫照我猜的；加實測與 12/13 驗證第 1…",
+          "project": "看板",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:35",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 02:31",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:31",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 02:29",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:29",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 02:25",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:25",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 02:03",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "02:03",
+          "repo": "root"
+        },
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-12 02:01",
@@ -31386,6 +31539,15 @@
         },
         {
           "kind": "commit",
+          "text": "proof.json auto-refresh 2026-12-12T02:13+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "02:13",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-12-12T01:18+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -31404,7 +31566,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 42 筆 commit 未列（未 push 40、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 2）"
+      "notes": "另有 60 筆 commit 未列（未 push 57、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 3）"
     }
   ]
 }
