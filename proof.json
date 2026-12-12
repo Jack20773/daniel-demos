@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:11+08:00",
+  "generated_at": "2026-12-12T19:12+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -30985,32 +30985,32 @@
     },
     {
       "date": "2026-12-12",
-      "commits": 187,
+      "commits": 198,
       "tickets_done": 0,
       "tickets_verify": 0,
-      "subagent_runs": 5,
-      "discord_replies": 22,
-      "tokens_main_wan": 639.4,
-      "tokens_sub_wan": 40.1,
-      "tokens_sessions": 90,
-      "tokens_msgs": 1887,
+      "subagent_runs": 6,
+      "discord_replies": 23,
+      "tokens_main_wan": 657.2,
+      "tokens_sub_wan": 44.9,
+      "tokens_sessions": 93,
+      "tokens_msgs": 1941,
       "tokens_by_model": {
-        "opus": 460.1,
-        "sonnet": 190.1,
+        "opus": 468.3,
+        "sonnet": 204.4,
         "haiku": 9.2,
         "fable": 20.1,
         "other": 0.0
       },
       "tokens_by_model_main": {
-        "opus": 453.2,
-        "sonnet": 156.9,
+        "opus": 461.4,
+        "sonnet": 166.5,
         "haiku": 9.2,
         "fable": 20.1,
         "other": 0.0
       },
       "tokens_by_model_sub": {
         "opus": 6.9,
-        "sonnet": 33.2,
+        "sonnet": 37.9,
         "haiku": 0.0,
         "fable": 0.0,
         "other": 0.0
@@ -31024,6 +31024,96 @@
       "items": [],
       "items_count": 0,
       "skipped": [
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 18:51",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "18:51",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 18:51",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "18:51",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "line-booking: 店主手冊補「全站上鎖」怎麼辦（盲評指出）",
+          "project": "預約系統",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "18:51",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "line-booking: 交接手冊寫入定案——後台密碼由又仟交接當天自設 6 位以上（總管轉定案）",
+          "project": "預約系統",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "18:50",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 18:49",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "18:49",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 18:27",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "18:27",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 18:15",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "18:15",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 18:06",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "18:06",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 18:06",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "18:06",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-12 18:01",
+          "project": "遠端",
+          "reason": "unpushed",
+          "reason_label": "未 push",
+          "time": "18:01",
+          "repo": "root"
+        },
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-12 17:57",
@@ -32538,6 +32628,15 @@
         },
         {
           "kind": "commit",
+          "text": "proof.json auto-refresh 2026-12-12T18:11+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "18:11",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-12-12T17:11+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -32709,7 +32808,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 187 筆 commit 未列（未 push 167、無 Co-Authored-By: Claude 2、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 18）"
+      "notes": "另有 198 筆 commit 未列（未 push 177、無 Co-Authored-By: Claude 2、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 19）"
     }
   ]
 }
