@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:09+08:00",
+  "generated_at": "2026-12-22T15:00+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -915,7 +915,7 @@
         {
           "kind": "commit",
           "text": "連結頁：我方其他站（health-coach、warroom…）傳過的也收、貼舊網址保留 #錨點（XVII 不再跳 X…",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "05:47",
@@ -1104,7 +1104,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-09 03:55",
-          "project": "遠端",
+          "project": "工具",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:55",
@@ -1113,7 +1113,7 @@
         {
           "kind": "commit",
           "text": "MV 局部重出修舊圖殘留（間奏圖卡／剪影／引擎改版都算進去、一次出完）＋換圖頁失敗訊息上正式站；測試改逐幀比整首",
-          "project": "報告站",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:54",
@@ -1149,7 +1149,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-09 03:31",
-          "project": "遠端",
+          "project": "工具",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:31",
@@ -1248,7 +1248,7 @@
         {
           "kind": "commit",
           "text": "MV 換圖頁沒送出改人話＋下一步（bad upload／daily limit／413／非 JSON 不再說成「網路」…",
-          "project": "mv-template",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:55",
@@ -1275,7 +1275,7 @@
         {
           "kind": "commit",
           "text": "報告站上線前擋寫死密鑰：reports_build.drop_secrets＋測試＋12/13 驗證第 8 條（學 C…",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:46",
@@ -1293,7 +1293,7 @@
         {
           "kind": "commit",
           "text": "mv: 換一張圖只重出變動段再接回舊片（partial.py＋mv_swap 接上＋測試）",
-          "project": "mv-template",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:44",
@@ -2892,7 +2892,7 @@
         {
           "kind": "commit",
           "text": "戰情室三行推播：成品文案從卡上原文取整句（不吃切 40 字的 label）、拿掉網址後補順句子、一件一行；測試改拿原文…",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "04:25",
@@ -3099,7 +3099,7 @@
         {
           "kind": "commit",
           "text": "跟張維峰學 AI 12/10 報告：做成 2 件、1 件沒改成照實寫",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:17",
@@ -3171,7 +3171,7 @@
         {
           "kind": "commit",
           "text": "戰情室三行推播：整句送出（Discord 不必用網頁短字數），收短時不留只剩「以前」的半句；測試改吃固定樣本",
-          "project": "warroom-board",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:04",
@@ -3225,7 +3225,7 @@
         {
           "kind": "commit",
           "text": "戰情室三行推播不再送半截字：超長標題收在標點／完整詞、不留沒關括號、不露卡代號（量到 10 處半截→0）",
-          "project": "warroom-board",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:00",
@@ -3270,7 +3270,7 @@
         {
           "kind": "commit",
           "text": "學張維峰 NB3 去邊：撤掉自證測試與舊對照圖（做法已 revert，證據留 fringe_still_1210.pn…",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:45",
@@ -3279,7 +3279,7 @@
         {
           "kind": "commit",
           "text": "Revert \"學張維峰 NB3：人物摳圖去邊（邊緣混的背景色換成最近的人物色），舊摳圖自動重做；撤掉色碼 INFO …",
-          "project": "mv-template",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:45",
@@ -3288,7 +3288,7 @@
         {
           "kind": "commit",
           "text": "學張維峰 NB3 去邊：真實引擎同秒對照（左改前 右改後）顯示變差（黑色鋸齒），已 revert，留證據圖",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:44",
@@ -3306,7 +3306,7 @@
         {
           "kind": "commit",
           "text": "學張維峰 NB3：人物摳圖去邊（邊緣混的背景色換成最近的人物色），舊摳圖自動重做；撤掉色碼 INFO 提示",
-          "project": "mv-template",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:38",
@@ -3315,7 +3315,7 @@
         {
           "kind": "commit",
           "text": "Revert \"學張維峰：Nano Banana 3 色碼剛好對上 -> palette_lint 色碼漂移提示（不擋…",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:38",
@@ -3342,7 +3342,7 @@
         {
           "kind": "commit",
           "text": "學張維峰：Nano Banana 3 色碼剛好對上 -> palette_lint 色碼漂移提示（不擋）+ni_che…",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:35",
@@ -4971,7 +4971,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-11 14:57",
-          "project": "遠端",
+          "project": "工具",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "14:57",
@@ -5520,7 +5520,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-11 07:29",
-          "project": "遠端",
+          "project": "工具",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "07:29",
@@ -5583,7 +5583,7 @@
         {
           "kind": "commit",
           "text": "verifier-exam-drop-1211: 考卷拿掉壞題、補新題、重考確認才開卡；verify_stale 帶戰…",
-          "project": "warroom-board",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "06:37",
@@ -6285,7 +6285,7 @@
         {
           "kind": "commit",
           "text": "跟張維峰學 AI 12/11 報告：舊片源頭補 3 件，三件都改成",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:55",
@@ -6294,7 +6294,7 @@
         {
           "kind": "commit",
           "text": "test_mediabox_1211：只比補過的元素、原頁面自己 5 次量就不一樣的（抽卡動畫）略過",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:49",
@@ -6303,7 +6303,7 @@
         {
           "kind": "commit",
           "text": "test_mediabox_1211：原頁面自己會動的頁（抽卡亂數）改成多取樣比對，不再誤判",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:41",
@@ -6402,7 +6402,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-11 03:17",
-          "project": "遠端",
+          "project": "工具",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:17",
@@ -6492,7 +6492,7 @@
         {
           "kind": "commit",
           "text": "報告站上線前，沒寬高的本站圖片依真實寬高補 aspect-ratio，慢載圖時字不再被往下推（月亮卡頁 CLS 0.2…",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:58",
@@ -6528,7 +6528,7 @@
         {
           "kind": "commit",
           "text": "影片比例驗證加 --live：打正式站三頁確認 <video> 都帶 aspect-ratio",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:51",
@@ -6555,7 +6555,7 @@
         {
           "kind": "commit",
           "text": "報告站上線前，沒寬高的 <video> 依影片真實寬高補 aspect-ratio，手機載入時影片框不再從 150 高…",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:46",
@@ -6699,7 +6699,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-11 01:21",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "01:21",
@@ -7409,7 +7409,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-12 23:13",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "23:13",
@@ -9389,7 +9389,7 @@
         {
           "kind": "commit",
           "text": "跟張維峰學 12/12 報告：3/3（Duet 附我推、三行推播不重貼、保全同句去重）",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:55",
@@ -9443,7 +9443,7 @@
         {
           "kind": "commit",
           "text": "學 always-on agents 記憶：戰情室三行推播不再整串重貼上次已報的事（折成「另 N 件上次已報」）；加實…",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:47",
@@ -10871,7 +10871,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-13 23:21",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "23:21",
@@ -11069,7 +11069,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-13 23:02",
-          "project": "hook",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "23:02",
@@ -11267,7 +11267,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-13 22:51",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "22:51",
@@ -11708,7 +11708,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-13 22:05",
-          "project": "hook",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "22:05",
@@ -11717,7 +11717,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-13 22:05",
-          "project": "hook",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "22:05",
@@ -11771,7 +11771,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-13 21:56",
-          "project": "hook",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "21:56",
@@ -12905,7 +12905,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-13 12:02",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "12:02",
@@ -12914,7 +12914,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-13 12:02",
-          "project": "hook",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "12:02",
@@ -13211,7 +13211,7 @@
         {
           "kind": "commit",
           "text": "kb_talk: TK-001~011、Q02、Q03 補他在意/當時（照賈維斯，卡 dc-1581503404277…",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "11:24",
@@ -14579,7 +14579,7 @@
         {
           "kind": "commit",
           "text": "reply-depth-gap-1213：「有沒有用」的尺從固定詞改成逐則判（帶我當時回覆當前文、每則留理由），對手標…",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "06:38",
@@ -14867,7 +14867,7 @@
         {
           "kind": "commit",
           "text": "修好 MV 手機頁聲音那一行（原本被「幾分前」程式清空），測試加瀏覽器檢查，報告數字改用腳本量",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:44",
@@ -15020,7 +15020,7 @@
         {
           "kind": "commit",
           "text": "learn-zwf 12-13：第 3 件、今天的帳、NotebookLM 寫進報告",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:49",
@@ -15038,7 +15038,7 @@
         {
           "kind": "commit",
           "text": "learn-zwf 12-13 第3件：量退回後重派加 high 有沒有用（量測腳本；結論不改程式）",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:48",
@@ -15065,7 +15065,7 @@
         {
           "kind": "commit",
           "text": "員工派工單：動工前先在第一則 note 寫「完成算／驗」（學 OpenAI Codex long-running wo…",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:43",
@@ -15137,7 +15137,7 @@
         {
           "kind": "commit",
           "text": "learn-zwf 12-13：報告骨架",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:31",
@@ -15173,7 +15173,7 @@
         {
           "kind": "commit",
           "text": "拔掉沒經他同意的四道擋回話檢查與三句自訂回話限制（他 12/13 01:38 1581364703064621179）",
-          "project": "hook",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:27",
@@ -17092,7 +17092,7 @@
         {
           "kind": "commit",
           "text": "extract.py：記憶檔暫存檔名每行程各自、寫入失敗只略過（修驗收退回：同時跑 PermissionError）",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "05:51",
@@ -17119,7 +17119,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-14 05:48",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "05:48",
@@ -17137,7 +17137,7 @@
         {
           "kind": "commit",
           "text": "子 claude 碰不到 Discord：新 hook discord-main-only（只放行主 session，…",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "05:47",
@@ -17236,7 +17236,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-14 05:42",
-          "project": "hook",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "05:42",
@@ -17344,7 +17344,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-14 05:31",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "05:31",
@@ -18100,7 +18100,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-14 01:41",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "01:41",
@@ -18190,7 +18190,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-14 01:36",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "01:36",
@@ -18802,7 +18802,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-14 00:25",
-          "project": "看板",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "00:25",
@@ -19927,7 +19927,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-16 17:48",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "17:48",
@@ -20134,7 +20134,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-16 16:11",
-          "project": "遠端",
+          "project": "工具",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "16:11",
@@ -20449,7 +20449,7 @@
         {
           "kind": "commit",
           "text": "dept-repeat: 回話慢案卷補 12/16 逐則慢因（79 則分類、12/14 拿掉催快規則前後對比）",
-          "project": "root",
+          "project": "skill",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "13:04",
@@ -20638,7 +20638,7 @@
         {
           "kind": "commit",
           "text": "ops-reconnect-gap-1210: 看門狗修誤報、中途斷線 2 分、空轉偵測認新開機字樣；真卡死端到端實測…",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "09:26",
@@ -21205,7 +21205,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-16 07:13",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "07:13",
@@ -21592,7 +21592,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-16 03:47",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:47",
@@ -21727,7 +21727,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-16 02:01",
-          "project": "遠端",
+          "project": "skill",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:01",
@@ -22159,7 +22159,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-17 11:00",
-          "project": "遠端",
+          "project": "工具",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "11:00",
@@ -22465,7 +22465,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-17 06:12",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "06:12",
@@ -22672,7 +22672,7 @@
         {
           "kind": "commit",
           "text": "learn-zhangweifeng 12/17 第三輪：刪檔備份補上 cd 後刪／PS 反斜線／區塊／管線（實刪 3…",
-          "project": "hook",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:48",
@@ -22744,7 +22744,7 @@
         {
           "kind": "commit",
           "text": "learn-zhangweifeng 12/17 退回重修：晨讀頭圖提示詞去範例＋角度＋避重複；刪檔前自動備份 hoo…",
-          "project": "hook",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:26",
@@ -22852,7 +22852,7 @@
         {
           "kind": "commit",
           "text": "learn-zhangweifeng: 2026-12-17 報告（3 件，早報 0/3：都沒改到他眼前）",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:52",
@@ -22888,7 +22888,7 @@
         {
           "kind": "commit",
           "text": "學 Kling 提示詞指南：Wan 提示詞缺鏡頭時提醒（只提醒不擋）＋測試",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:45",
@@ -23851,7 +23851,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-18 13:11",
-          "project": "遠端",
+          "project": "工具",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "13:11",
@@ -24238,7 +24238,7 @@
         {
           "kind": "commit",
           "text": "warroom: 等你決定題卡面不收合——怎麼來的整段不剪、選項差在哪抽成獨立一行（卡 warroom-askwhy-…",
-          "project": "warroom-board",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "08:44",
@@ -24373,7 +24373,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-18 07:29",
-          "project": "遠端",
+          "project": "skill",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "07:29",
@@ -24724,7 +24724,7 @@
         {
           "kind": "commit",
           "text": "報告站置頂改由全期好評逐則判決決定（8→13 頁），首頁改一排橫滑小卡＋全部頁",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "04:12",
@@ -24832,7 +24832,7 @@
         {
           "kind": "commit",
           "text": "報告站置頂補齊他評過分／稱讚過的頁（2→8 頁），測試改從評分紀錄對",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:28",
@@ -24895,7 +24895,7 @@
         {
           "kind": "commit",
           "text": "learn-zwf 12/18 報告：3 件（Lyria 4 排表局部改、報告站置頂、員工先寫完成長什麼樣）",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:02",
@@ -24949,7 +24949,7 @@
         {
           "kind": "commit",
           "text": "報告站首頁：他點過頭的（79 分、零圖片）釘在首頁與 MV 分類頁最上面（學 Claude Explore 的置頂）；…",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:51",
@@ -25777,7 +25777,7 @@
         {
           "kind": "commit",
           "text": "營運長省額度報告：補修後真實一輪（卡 quota-leadbrief-trim-1219）",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "18:51",
@@ -26047,7 +26047,7 @@
         {
           "kind": "commit",
           "text": "營運長每輪不再先讀維運部兩份說明書：用得到的幾句＋心跳任務全文直接附在派工單（卡 quota-leadbrief-tr…",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "14:44",
@@ -26533,7 +26533,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-19 09:30",
-          "project": "遠端",
+          "project": "工具",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "09:30",
@@ -26974,7 +26974,7 @@
         {
           "kind": "commit",
           "text": "跟張維峰學 AI 2026-12-19 報告：改好 2 件、沒改成 1 件",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "03:20",
@@ -27082,7 +27082,7 @@
         {
           "kind": "commit",
           "text": "學 Meta Muse Video 2：實際生圖比對（改前/改後各 8 seed）——沒改善、no face 反而變差…",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:51",
@@ -27091,7 +27091,7 @@
         {
           "kind": "commit",
           "text": "Revert \"學 Meta Muse Video 2 指南：生圖正向提示詞不寫「without／no X」，搬進負向…",
-          "project": "mv-template",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:51",
@@ -27109,7 +27109,7 @@
         {
           "kind": "commit",
           "text": "學 Meta Muse Video 2 指南：生圖正向提示詞不寫「without／no X」，搬進負向（8 處）；附 …",
-          "project": "mv-template",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:32",
@@ -27190,7 +27190,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-19 00:17",
-          "project": "遠端",
+          "project": "工具",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "00:17",
@@ -27244,7 +27244,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-19 00:11",
-          "project": "遠端",
+          "project": "skill",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "00:11",
@@ -27992,7 +27992,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-20 23:00",
-          "project": "hook",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "23:00",
@@ -28100,7 +28100,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-20 22:41",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "22:41",
@@ -28289,7 +28289,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-20 22:04",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "22:04",
@@ -28343,7 +28343,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-20 21:57",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "21:57",
@@ -28451,7 +28451,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-20 21:41",
-          "project": "遠端",
+          "project": "工具",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "21:41",
@@ -28631,7 +28631,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-20 21:12",
-          "project": "看板",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "21:12",
@@ -29792,7 +29792,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-20 17:23",
-          "project": "遠端",
+          "project": "工具",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "17:23",
@@ -30152,7 +30152,7 @@
         {
           "kind": "commit",
           "text": "斷網停住的分身會被認出來、網路通了自動接著做（卡 ops-netdrop-worker-stuck-1220）",
-          "project": "skill",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "15:38",
@@ -31124,7 +31124,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-20 11:53",
-          "project": "遠端",
+          "project": "工具",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "11:53",
@@ -31403,7 +31403,7 @@
         {
           "kind": "commit",
           "text": "戰情室一般檔案直送、不過程式不吃每天 10 萬次；加鎖的部署檢查",
-          "project": "warroom-board",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "10:35",
@@ -31592,7 +31592,7 @@
         {
           "kind": "commit",
           "text": "學張維峰 12/20：報告＋第 2、3 件的計數與對照表",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "10:07",
@@ -31601,7 +31601,7 @@
         {
           "kind": "commit",
           "text": "每日睡眠日報／成本日報排程開啟錯過補跑（StartWhenAvailable）；加驗證檔 test_taskcatch…",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "10:05",
@@ -31682,7 +31682,7 @@
         {
           "kind": "commit",
           "text": "首頁快捷列、晨間信的戰情室也改連活的戰情室；測試補驗產生程式與正式首頁",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "09:46",
@@ -31700,7 +31700,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-20 09:43",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "09:43",
@@ -31781,7 +31781,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-20 09:38",
-          "project": "hook",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "09:38",
@@ -31826,7 +31826,7 @@
         {
           "kind": "commit",
           "text": "報告站首頁「戰情室」改連活的戰情室（原連到離線舊快照頁：紅條「連不上雲端」、資料停在 12/19）",
-          "project": "報告站",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "09:35",
@@ -31835,7 +31835,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-20 09:35",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "09:35",
@@ -32195,7 +32195,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-20 09:12",
-          "project": "遠端",
+          "project": "skill",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "09:12",
@@ -32879,7 +32879,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-21 22:06",
-          "project": "遠端",
+          "project": "工具",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "22:06",
@@ -34490,7 +34490,7 @@
         {
           "kind": "commit",
           "text": "learn-zhangweifeng: 2026-12-21 報告三件",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "08:06",
@@ -34544,7 +34544,7 @@
         {
           "kind": "commit",
           "text": "learn 派工單加 wired_check：改檔前先查有沒有人在叫它（submit_check 12/13 被拔掉後…",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "07:56",
@@ -34571,7 +34571,7 @@
         {
           "kind": "commit",
           "text": "submit_check: evidence 引用的 commit hash 查不到時提醒（學 GPT-Live-1.…",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "07:48",
@@ -34679,7 +34679,7 @@
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-21 04:20",
-          "project": "遠端",
+          "project": "工具",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "04:20",
@@ -35186,25 +35186,25 @@
     },
     {
       "date": "2026-12-22",
-      "commits": 184,
+      "commits": 197,
       "tickets_done": 0,
       "tickets_verify": 0,
       "subagent_runs": 4,
       "discord_replies": 22,
-      "tokens_main_wan": 917.2,
+      "tokens_main_wan": 998.2,
       "tokens_sub_wan": 19.2,
-      "tokens_sessions": 111,
-      "tokens_msgs": 1745,
+      "tokens_sessions": 117,
+      "tokens_msgs": 1861,
       "tokens_by_model": {
-        "opus": 413.3,
-        "sonnet": 518.8,
+        "opus": 468.4,
+        "sonnet": 544.7,
         "haiku": 4.3,
         "fable": 0.0,
         "other": 0.0
       },
       "tokens_by_model_main": {
-        "opus": 413.3,
-        "sonnet": 499.6,
+        "opus": 468.4,
+        "sonnet": 525.5,
         "haiku": 4.3,
         "fable": 0.0,
         "other": 0.0
@@ -35225,6 +35225,114 @@
       "items": [],
       "items_count": 0,
       "skipped": [
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 14:51",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "14:51",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 14:33",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "14:33",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 14:30",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "14:30",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 14:29",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "14:29",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 14:27",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "14:27",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 14:21",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "14:21",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 14:13",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "14:13",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 14:07",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "14:07",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 14:06",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "14:06",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 14:05",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "14:05",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 14:04",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "14:04",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 14:02",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "14:02",
+          "repo": "root"
+        },
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-22 13:15",
@@ -35336,7 +35444,7 @@
         {
           "kind": "commit",
           "text": "報告站首頁現況行加第二行「正在做：…」；張維峰 12/22 第三件換成這個",
-          "project": "reports-site",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "12:16",
@@ -35939,7 +36047,7 @@
         {
           "kind": "commit",
           "text": "musiclearn: 更正「不按會到結果頁」的錯誤說法、補線上重量結果（卡 create-musiclearn-da…",
-          "project": "記憶",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "05:28",
@@ -35948,7 +36056,7 @@
         {
           "kind": "commit",
           "text": "musiclearn: 回訪一打開就放第1天旋律（瀏覽器擋聲音時點任何地方就放）＋錄今天的你（卡 create-mus…",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "05:24",
@@ -36029,7 +36137,7 @@
         {
           "kind": "commit",
           "text": "learn: 拔掉 wired_check 與派工單那句（搜名字判不出死活，會把人趕離排程中的活程式）",
-          "project": "工具",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "04:22",
@@ -36245,7 +36353,7 @@
         {
           "kind": "commit",
           "text": "學 Gemini agent：量機器主動發訊息的量（唯讀腳本，沒改行為）",
-          "project": "root",
+          "project": "遠端",
           "reason": "no_remote",
           "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
           "time": "02:51",
@@ -36721,6 +36829,15 @@
         },
         {
           "kind": "commit",
+          "text": "proof.json auto-refresh 2026-12-22T14:09+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "14:09",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-12-22T13:10+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -36883,7 +37000,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 184 筆 commit 未列（repo 沒有 GitHub remote（沒有可點連結） 165、無 Co-Authored-By: Claude 5、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 14）"
+      "notes": "另有 197 筆 commit 未列（repo 沒有 GitHub remote（沒有可點連結） 177、無 Co-Authored-By: Claude 5、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 15）"
     }
   ]
 }
