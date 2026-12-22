@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:10+08:00",
+  "generated_at": "2026-12-22T08:09+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -35186,25 +35186,25 @@
     },
     {
       "date": "2026-12-22",
-      "commits": 120,
+      "commits": 127,
       "tickets_done": 0,
       "tickets_verify": 0,
       "subagent_runs": 4,
-      "discord_replies": 14,
-      "tokens_main_wan": 505.2,
+      "discord_replies": 16,
+      "tokens_main_wan": 554.1,
       "tokens_sub_wan": 19.2,
-      "tokens_sessions": 70,
-      "tokens_msgs": 1084,
+      "tokens_sessions": 77,
+      "tokens_msgs": 1162,
       "tokens_by_model": {
-        "opus": 227.8,
-        "sonnet": 292.3,
+        "opus": 252.5,
+        "sonnet": 316.4,
         "haiku": 4.3,
         "fable": 0.0,
         "other": 0.0
       },
       "tokens_by_model_main": {
-        "opus": 227.8,
-        "sonnet": 273.1,
+        "opus": 252.5,
+        "sonnet": 297.2,
         "haiku": 4.3,
         "fable": 0.0,
         "other": 0.0
@@ -35225,6 +35225,60 @@
       "items": [],
       "items_count": 0,
       "skipped": [
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 07:27",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "07:27",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 07:26",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "07:26",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 07:23",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "07:23",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 07:17",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "07:17",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 07:13",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "07:13",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-22 07:08",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "07:08",
+          "repo": "root"
+        },
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-22 06:54",
@@ -36221,6 +36275,24 @@
           "project": "工作證明頁",
           "reason": "no_coauthor",
           "reason_label": "無 Co-Authored-By: Claude",
+          "time": "08:03",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
+          "text": "proof.json auto-refresh 2026-12-22T07:10+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "07:10",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
+          "text": "focus: 五級分法（tiers.json 產生）",
+          "project": "工作證明頁",
+          "reason": "no_coauthor",
+          "reason_label": "無 Co-Authored-By: Claude",
           "time": "06:33",
           "repo": "daniel-demos"
         },
@@ -36307,7 +36379,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 120 筆 commit 未列（repo 沒有 GitHub remote（沒有可點連結） 109、無 Co-Authored-By: Claude 4、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 7）"
+      "notes": "另有 128 筆 commit 未列（repo 沒有 GitHub remote（沒有可點連結） 115、無 Co-Authored-By: Claude 5、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 8）"
     }
   ]
 }
