@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:00+08:00",
+  "generated_at": "2026-12-24T22:00+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -37434,25 +37434,25 @@
     },
     {
       "date": "2026-12-24",
-      "commits": 305,
+      "commits": 315,
       "tickets_done": 0,
       "tickets_verify": 0,
       "subagent_runs": 30,
-      "discord_replies": 16,
-      "tokens_main_wan": 1996.8,
+      "discord_replies": 18,
+      "tokens_main_wan": 2063.9,
       "tokens_sub_wan": 187.9,
-      "tokens_sessions": 208,
-      "tokens_msgs": 3217,
+      "tokens_sessions": 214,
+      "tokens_msgs": 3321,
       "tokens_by_model": {
-        "opus": 1092.7,
-        "sonnet": 996.9,
+        "opus": 1093.9,
+        "sonnet": 1062.8,
         "haiku": 10.3,
         "fable": 84.9,
         "other": 0.0
       },
       "tokens_by_model_main": {
-        "opus": 1053.5,
-        "sonnet": 848.2,
+        "opus": 1054.7,
+        "sonnet": 914.1,
         "haiku": 10.3,
         "fable": 84.9,
         "other": 0.0
@@ -37473,6 +37473,87 @@
       "items": [],
       "items_count": 0,
       "skipped": [
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-24 21:51",
+          "project": "記憶",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "21:51",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-24 21:51",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "21:51",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-24 21:51",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "21:51",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-24 21:51",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "21:51",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-24 21:38",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "21:38",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-24 21:26",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "21:26",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-24 21:22",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "21:22",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-24 21:21",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "21:21",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-24 21:12",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "21:12",
+          "repo": "root"
+        },
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-24 20:55",
@@ -40013,6 +40094,15 @@
         },
         {
           "kind": "commit",
+          "text": "proof.json auto-refresh 2026-12-24T21:00+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "21:00",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-12-24T20:00+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -40220,7 +40310,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 305 筆 commit 未列（repo 沒有 GitHub remote（沒有可點連結） 281、無 Co-Authored-By: Claude 3、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 21）"
+      "notes": "另有 315 筆 commit 未列（repo 沒有 GitHub remote（沒有可點連結） 290、無 Co-Authored-By: Claude 3、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 22）"
     }
   ]
 }
