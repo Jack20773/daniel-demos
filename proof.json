@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:00+08:00",
+  "generated_at": "2026-12-28T03:00+08:00",
   "rules_version": 3,
   "days": [
     {
@@ -34252,32 +34252,32 @@
     },
     {
       "date": "2026-12-28",
-      "commits": 26,
+      "commits": 47,
       "tickets_done": 0,
       "tickets_verify": 0,
-      "subagent_runs": 1,
+      "subagent_runs": 5,
       "discord_replies": 2,
-      "tokens_main_wan": 193.1,
-      "tokens_sub_wan": 7.1,
-      "tokens_sessions": 16,
-      "tokens_msgs": 293,
+      "tokens_main_wan": 263.6,
+      "tokens_sub_wan": 41.4,
+      "tokens_sessions": 26,
+      "tokens_msgs": 487,
       "tokens_by_model": {
-        "opus": 14.5,
-        "sonnet": 180.2,
+        "opus": 29.7,
+        "sonnet": 262.1,
         "haiku": 0.0,
-        "fable": 5.5,
+        "fable": 13.2,
         "other": 0.0
       },
       "tokens_by_model_main": {
-        "opus": 14.5,
-        "sonnet": 173.1,
+        "opus": 29.7,
+        "sonnet": 220.7,
         "haiku": 0.0,
-        "fable": 5.5,
+        "fable": 13.2,
         "other": 0.0
       },
       "tokens_by_model_sub": {
         "opus": 0.0,
-        "sonnet": 7.1,
+        "sonnet": 41.4,
         "haiku": 0.0,
         "fable": 0.0,
         "other": 0.0
@@ -34291,6 +34291,177 @@
       "items": [],
       "items_count": 0,
       "skipped": [
+        {
+          "kind": "commit",
+          "text": "MV 模板頁：選圖打開時收起「剛更新」提示泡，不再蓋住複製鈕",
+          "project": "報告站",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:56",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "MV 模板頁換圖列：手機上被底部分頁列蓋住，改成停在分頁列上方（跟著實際高度）",
+          "project": "報告站",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:52",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-28 02:49",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:49",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "learn-zwf 12/28：三件學習報告",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:47",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "learn: 員工交件欄多一項「他沒講、我替他定的品味／設計＋沒選的另一個做法」（Thariq 防 AI 廢料提示詞）",
+          "project": "工具",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:46",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-28 02:44",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:44",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "MV 模板頁：點不到的「確定換圖」改成「複製這句」貼到 Discord；pick.py 不再把場景名 melt 當歌名…",
+          "project": "mv-template",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:42",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-28 02:33",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:33",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "learn: 每日學習派工單拿掉「驗證日要排計時器」、帶上他 12/27 22:14 沒同意不新寫程式（Addy 第 …",
+          "project": "工具",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:32",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-28 02:31",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:31",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-28 02:24",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:24",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-28 02:24",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:24",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-28 02:23",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:23",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-28 02:14",
+          "project": "看板",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:14",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-28 02:14",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:14",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-28 02:10",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:10",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-28 02:03",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:03",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "institution: session 自動存檔 2026-12-28 02:03",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:03",
+          "repo": "root"
+        },
+        {
+          "kind": "commit",
+          "text": "早報改不改得回：不再從句子猜，只認明寫欄位，沒寫的由寫早報的人讀整句判（驗收退回修正）",
+          "project": "遠端",
+          "reason": "no_remote",
+          "reason_label": "repo 沒有 GitHub remote（沒有可點連結）",
+          "time": "02:02",
+          "repo": "root"
+        },
         {
           "kind": "commit",
           "text": "institution: session 自動存檔 2026-12-28 01:54",
@@ -34509,6 +34680,24 @@
         },
         {
           "kind": "commit",
+          "text": "focus: 五級分法（tiers.json 產生）",
+          "project": "工作證明頁",
+          "reason": "no_coauthor",
+          "reason_label": "無 Co-Authored-By: Claude",
+          "time": "02:01",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
+          "text": "proof.json auto-refresh 2026-12-28T02:00+08:00 (days=14 ite…",
+          "project": "工作證明頁",
+          "reason": "automated",
+          "reason_label": "自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步）",
+          "time": "02:00",
+          "repo": "daniel-demos"
+        },
+        {
+          "kind": "commit",
           "text": "proof.json auto-refresh 2026-12-28T01:00+08:00 (days=14 ite…",
           "project": "工作證明頁",
           "reason": "automated",
@@ -34527,7 +34716,7 @@
         }
       ],
       "selfreport": [],
-      "notes": "另有 26 筆 commit 未列（repo 沒有 GitHub remote（沒有可點連結） 24、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 2）"
+      "notes": "另有 47 筆 commit 未列（repo 沒有 GitHub remote（沒有可點連結） 43、無 Co-Authored-By: Claude 1、自動化（收工/BOOT_BRIEF/daily log/liveness/proof.json/自動同步） 3）"
     }
   ]
 }
